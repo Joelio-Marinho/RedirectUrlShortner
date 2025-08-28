@@ -13,6 +13,6 @@ public class UrlData {
 
     private String originalUrl;
 
-    private long expirationtime;
+    private long expirationTime;
 
 }

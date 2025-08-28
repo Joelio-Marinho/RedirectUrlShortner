@@ -49,7 +49,7 @@ public class Main implements RequestHandler<Map<String, Object>, Map<String, Obj
         long currentTimeInSeconds = System.currentTimeMillis() / 1000;
         Map<String, Object> response = new HashMap<>();
 
-        if (currentTimeInSeconds > urlData.getExpirationtime()) {
+        if (currentTimeInSeconds > urlData.getExpirationTime()) {
 
             response.put("StatusCode", 410);
             response.put("body", "This URL has expired.");
